@@ -1,0 +1,32 @@
+STUDENT CAMPUS GUIDE - SAMPLE OUTPUTS
+
+These examples show the expected behavior of the program.
+Run the Python file locally to capture your own terminal output for submission.
+
+QUERY 1
+Student query: I need help with the library.
+Cleaned tokens: ['i', 'need', 'help', 'with', 'the', 'library']
+Selected service: Library
+Route: Helpdesk -> Main Hall -> Library
+Guidance: You can visit the Library for books, study space, and reading facilities.
+
+QUERY 2
+Student query: Where is the registration office?
+Cleaned tokens: ['where', 'is', 'the', 'registration', 'office']
+Selected service: Registration
+Route: Helpdesk -> Admin Block -> Registration Office
+Guidance: The Registration Office can guide you about enrollment and course registration.
+
+QUERY 3
+Student query: I need to pay my fees.
+Cleaned tokens: ['i', 'need', 'to', 'pay', 'my', 'fees']
+Selected service: Finance
+Route: Helpdesk -> Admin Block -> Finance Office
+Guidance: The Finance Office can help with fee payments and related questions.
+
+QUERY 4 - UNKNOWN QUERY
+Student query: Can you tell me about sports?
+Cleaned tokens: ['can', 'you', 'tell', 'me', 'about', 'sports']
+Service: Not identified
+Route: Not available
+Sorry, I could not understand your request. Please try using words such as library, registration, fees, or Wi-Fi.
