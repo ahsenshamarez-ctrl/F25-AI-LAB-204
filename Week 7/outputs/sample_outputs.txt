@@ -1,0 +1,35 @@
+WEEK 7 — SAMPLE OUTPUT EVIDENCE
+Program: campus_helpdesk.py
+
+--- Test 1 ---
+Student query: Where can I get help with registration?
+Clean tokens: ['where', 'can', 'i', 'get', 'help', 'with', 'registration']
+Detected service: Registration Office
+BFS route: Helpdesk -> Admin Block -> Registration Office
+BFS visit trace: Helpdesk -> Admin Block -> IT Center -> Library -> Registration Office
+Guidance: Visit the Registration Office for enrollment and course-registration guidance.
+Note: This is a simple demonstration, not official university advice.
+
+--- Test 2 ---
+Student query: I need help with my tuition fee payment.
+Clean tokens: ['i', 'need', 'help', 'with', 'my', 'tuition', 'fee', 'payment']
+Detected service: Finance Office
+BFS route: Helpdesk -> Admin Block -> Finance Office
+BFS visit trace: Helpdesk -> Admin Block -> IT Center -> Library -> Registration Office -> Finance Office
+Guidance: Visit the Finance Office for fee, payment, or scholarship-related guidance.
+Note: This is a simple demonstration, not official university advice.
+
+--- Test 3 ---
+Student query: I forgot my portal password.
+Clean tokens: ['i', 'forgot', 'my', 'portal', 'password']
+Detected service: IT Center
+BFS route: Helpdesk -> IT Center
+BFS visit trace: Helpdesk -> Admin Block -> IT Center
+Guidance: Visit the IT Center for account, password, portal, or network support.
+Note: This is a simple demonstration, not official university advice.
+
+--- Test 4 — Unknown query ---
+Student query: What is the best place to relax?
+Clean tokens: ['what', 'is', 'the', 'best', 'place', 'to', 'relax']
+Detected service: Unknown
+Guidance: Sorry, I could not identify the correct service. Please contact the campus helpdesk staff for assistance.
